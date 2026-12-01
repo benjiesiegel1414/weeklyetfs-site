@@ -129,6 +129,8 @@
   });
 
   function sticky() {
+    /* Turned off Dec 1, 2026 while Roundhill ($DINK) sponsors the site. Set to true to bring it back. */
+    var PRO_STICKY_ON = false; if (!PRO_STICKY_ON) return;
     var off = false; try { off = sessionStorage.getItem('wxpStickyOff') === '1'; } catch (e) {}
     if (off || document.getElementById('wxpSticky')) return;
     var bar = document.createElement('div'); bar.id = 'wxpSticky'; bar.setAttribute('role', 'complementary'); bar.setAttribute('aria-label', 'TopDividendETFsPRO');
