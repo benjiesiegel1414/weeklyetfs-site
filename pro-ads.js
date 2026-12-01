@@ -1,6 +1,5 @@
-/* WeeklyETFs.com x TopDividendETFsPRO house ads
-   - Fills every <div class="wx-pro-ad"></div> slot with the in-content PRO banner
-   - Adds one banner above the footer on pages that have no slot
+/* WeeklyETFs.com display ads
+   - Site sponsor banner (Roundhill $DINK) at the top and bottom of every page, in place of the old PRO slots
    - Adds the sticky PRO bar at the bottom of every page (closable, remembered per visit) */
 (function () {
   if (window.__wxProAds) return; window.__wxProAds = true;
@@ -85,20 +84,49 @@
       '<small class="wxp-label">From our network</small>';
   }
 
-  function fill() {
-    var slots = document.querySelectorAll('.wx-pro-ad');
-    if (!slots.length && !document.querySelector('.pro-btn')) {
-      var s = document.createElement('div'); s.className = 'wx-pro-ad';
-      var foot = document.querySelector('footer');
-      if (foot && foot.parentNode) foot.parentNode.insertBefore(s, foot); else document.body.appendChild(s);
-      slots = [s];
-    }
-    for (var i = 0; i < slots.length; i++) {
-      var el = slots[i]; if (el.getAttribute('data-filled')) continue;
-      var place = 'banner_' + (i + 1);
-      el.classList.add('wxp-slot'); el.setAttribute('data-filled', '1'); el.innerHTML = card(place);
-    }
+  /* ===== Site sponsor: Roundhill $DINK (6-month exclusive, from Dec 1, 2026) =====
+     One 728x90 banner at the top and one at the bottom of every page, replacing the PRO house-ad slots. */
+  var SP = { href: 'https://www.roundhillinvestments.com/etf/dink/', img: '/roundhill-dink-728x90.png',
+    alt: 'Roundhill S&P 500 Defensive Income ETF ($DINK): income from the S&P 500 with a built-in downside cushion. Now trading.' };
+  var spCss = '.wx-sp{width:94%;max-width:1000px;margin:16px auto;display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;font-family:Lato,"Segoe UI",Roboto,Arial,sans-serif}' +
+    '.wx-sp a{display:block;line-height:0;max-width:100%}' +
+    '.wx-sp img{display:block;width:728px;max-width:100%;height:auto;aspect-ratio:728/90;border:0;transition:transform .3s ease}' +
+    '.wx-sp:hover img{transform:scale(1.02)}' +
+    '.wx-sp small{color:#666;font-size:.78em;font-weight:600}' +
+    '@media print{.wx-sp{display:none!important}}';
+  var st2 = document.createElement('style'); st2.textContent = spCss; document.head.appendChild(st2);
+  function spBanner(place) {
+    var d = document.createElement('div'); d.className = 'wx-sp'; d.setAttribute('data-sponsor', place);
+    d.innerHTML = '<a href="' + SP.href + '" target="_blank" rel="sponsored noopener" data-sp="' + place + '"><img src="' + SP.img + '" width="728" height="90" alt="' + SP.alt + '"></a><small>Sponsored By</small>';
+    return d;
   }
+  function fill() {
+    if (document.querySelector('.wx-sp')) return;
+    var foot = null, fs = document.querySelectorAll('footer');
+    for (var i = 0; i < fs.length; i++) { if (!fs[i].parentElement.closest('footer')) foot = fs[i]; }
+    var slots = Array.prototype.slice.call(document.querySelectorAll('.wx-pro-ad'));
+    var inFoot = function (el) { return foot && (foot.contains(el) || el.nextElementSibling === foot); };
+    var top = null;
+    for (var j = 0; j < slots.length; j++) { if (!inFoot(slots[j])) { top = slots[j]; break; } }
+    /* top banner: the page's first in-content slot, otherwise right under the page title */
+    var topB = spBanner('top');
+    if (top) { top.parentNode.replaceChild(topB, top); }
+    else {
+      var h1 = document.querySelector('h1'), anchor = null;
+      if (h1) { anchor = h1; var par = h1.parentElement; if (par && /main-h1|hero|title|page-head/i.test(par.className || '') && par.children.length <= 3) anchor = par; }
+      else anchor = document.querySelector('.site-network-bar') || document.querySelector('header');
+      if (anchor && anchor.parentNode) anchor.parentNode.insertBefore(topB, anchor.nextSibling); else document.body.insertBefore(topB, document.body.firstChild);
+    }
+    /* remove every other old PRO slot */
+    slots.forEach(function (el) { if (el.parentNode) el.parentNode.removeChild(el); });
+    /* bottom banner: just above the footer */
+    var botB = spBanner('bottom');
+    if (foot && foot.parentNode) foot.parentNode.insertBefore(botB, foot); else document.body.appendChild(botB);
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('[data-sp]');
+    if (a) { try { if (typeof gtag === 'function') gtag('event', 'sponsor_click', { sponsor: 'roundhill_dink', placement: a.getAttribute('data-sp'), page_path: location.pathname }); } catch (x) {} }
+  });
 
   function sticky() {
     var off = false; try { off = sessionStorage.getItem('wxpStickyOff') === '1'; } catch (e) {}
