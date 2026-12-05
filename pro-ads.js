@@ -169,3 +169,11 @@
   function go() { fill(); sticky(); search(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
 })();
+
+/* Advertise link at the very bottom of every page (pages whose footer doesn't already have one) */
+(function(){function go(){try{if(/\/advertise/.test(location.pathname)||document.querySelector('footer a[href="/advertise"]'))return;var fs=document.querySelectorAll('footer');var f=fs[fs.length-1];if(!f)return;
+var a=document.createElement('a');a.href='/advertise';a.textContent='Advertise';
+var top=f.querySelector('a[href*="topetfs.com"]');
+if(top){top.insertAdjacentText('afterend',' | ');top.parentNode.insertBefore(a,top.nextSibling.nextSibling||null);}
+else{var p=document.createElement('div');p.style.cssText='margin-top:10px;text-align:center';a.style.fontWeight='700';p.appendChild(a);f.appendChild(p);}}catch(e){}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();
