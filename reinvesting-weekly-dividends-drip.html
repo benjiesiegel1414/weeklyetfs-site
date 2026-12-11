@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="Benjie">
+
+<title>Should You Reinvest Weekly Dividends? DRIP Math (2026)</title>
+<meta name="description" content="Should you reinvest weekly dividends? Weekly vs monthly compounding math, real reinvest vs cash results for $QDTE, $XDTE, $CHPY and $ULTY, and a calculator.">
+<meta name="keywords" content="should you reinvest weekly dividends, reinvesting weekly dividends, weekly dividend etf drip, weekly drip vs monthly drip, do weekly dividends compound faster, weekly dividend compounding calculator, reinvest dividends or take cash, qdte drip, ulty drip, yieldmax drip, how to reinvest weekly dividends, dividend reinvestment wash sale">
+
+<link rel="canonical" href="https://weeklyetfs.com/reinvesting-weekly-dividends-drip.html">
+
+<meta property="og:title" content="Should You Reinvest Weekly Dividends? Weekly DRIP vs Taking the Cash">
+<meta property="og:description" content="$10,000 in $QDTE at launch: $14,645 reinvested vs $13,118 taking cash. In $ULTY, reinvesting did worse. When weekly DRIP works and when it hurts.">
+<meta property="og:url" content="https://weeklyetfs.com/reinvesting-weekly-dividends-drip.html">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://weeklyetfs.com/reinvesting-weekly-dividends-drip.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:site_name" content="WeeklyETFs.com">
+<meta property="article:published_time" content="2026-12-11T10:00:00-05:00">
+<meta property="article:author" content="Benjie">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@WeeklyETFs">
+<meta name="twitter:title" content="Should You Reinvest Weekly Dividends? DRIP Math (2026)">
+<meta name="twitter:description" content="$10,000 in $QDTE at launch: $14,645 reinvested vs $13,118 taking cash. In $ULTY, reinvesting did worse. When weekly DRIP works and when it hurts.">
+<meta name="twitter:image" content="https://weeklyetfs.com/reinvesting-weekly-dividends-drip.jpg">
+
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="icon" href="/favicon.ico">
+<meta name="theme-color" content="#001f3d">
+
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EG30PW49ZN"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-EG30PW49ZN');
+</script>
+
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Should You Reinvest Weekly Dividends? DRIP Math (2026)", "description": "Whether to reinvest weekly dividends: the compounding math for weekly versus monthly reinvestment, real results for six weekly dividend ETFs, how much to reinvest to offset price decay, DRIP setup and taxes.", "datePublished": "2026-12-11T10:00:00-05:00", "dateModified": "2026-12-11T10:00:00-05:00", "author": {"@type": "Person", "name": "Benjie"}, "publisher": {"@type": "Organization", "name": "WeeklyETFs.com", "url": "https://weeklyetfs.com/"}, "image": "https://weeklyetfs.com/reinvesting-weekly-dividends-drip.jpg", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://weeklyetfs.com/reinvesting-weekly-dividends-drip.html"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "WeeklyETFs.com", "item": "https://weeklyetfs.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://weeklyetfs.com/blog"}, {"@type": "ListItem", "position": 3, "name": "Should You Reinvest Weekly Dividends?", "item": "https://weeklyetfs.com/reinvesting-weekly-dividends-drip.html"}]}, {"@type": "FAQPage", "mainEntity": [
+{"@type": "Question", "name": "Should I reinvest weekly dividends or take the cash?", "acceptedAnswer": {"@type": "Answer", "text": "Reinvest when the fund has a positive total return and you do not need the income yet. From launch through December 11, 2026, 10,000 in QDTE grew to about 14,645 with payouts reinvested versus 13,118 taking cash. For funds with a negative total return, reinvesting can do worse: in ULTY the reinvested result was about 9,196 versus 9,822 taking cash."}},
+{"@type": "Question", "name": "Do weekly dividends compound faster than monthly dividends?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, slightly. At a 12% yield with a constant price, reinvesting weekly gives an effective annual yield of 12.73% versus 12.68% for monthly, an extra 5 or so per 10,000 a year. The edge grows with the yield but stays small next to fund quality."}},
+{"@type": "Question", "name": "Do I pay taxes on reinvested weekly dividends?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. In a taxable account, reinvested distributions are taxed the same as cash distributions for that year. Each reinvestment also creates a new tax lot. In a Roth IRA or other tax-advantaged account, reinvested payouts are not taxed as they compound."}},
+{"@type": "Question", "name": "How much of a weekly dividend should I reinvest?", "acceptedAnswer": {"@type": "Answer", "text": "To keep your position value and income from shrinking, reinvest a share of each payout roughly equal to the fund's annual price decay divided by its yield. A fund yielding 30% that loses 15% of its share price per year needs about half of each payout reinvested to stay level."}},
+{"@type": "Question", "name": "Can a weekly DRIP cause a wash sale?", "acceptedAnswer": {"@type": "Answer", "text": "It can. If you sell shares at a loss and a dividend reinvestment buys the same fund within 30 days before or after, the loss on a matching number of shares can be disallowed and added to the basis of the new shares. Turning off automatic reinvestment before selling at a loss avoids this."}}
+]}]}
+</script>
+
+<style>
+:root{
+  --navy:#001f3d;
+  --navy-mid:#0a3a63;
+  --navy-soft:#e6eff8;
+  --bg:#f4f4f4;
+  --white:#fff;
+  --text:#333;
+  --text-mid:#444;
+  --text-light:#666;
+  --border:#cfe0f0;
+  --shadow:0 4px 15px rgba(0,0,0,.12);
+  --gold:#FFD700;
+  --up:#27ae60;
+  --down:#e74c3c;
+  --warn:#b45309;
+  --sky:#8FD2FF;
+}
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;overflow-x:hidden;width:100%;}
+body{font-family:'Lato',Arial,sans-serif;background:var(--bg);color:var(--text);display:flex;flex-direction:column;align-items:center;min-height:100vh;line-height:1.65;}
+
+header{background:var(--navy);padding:8px 20px;text-align:center;width:100%;box-shadow:0 2px 5px rgba(0,0,0,.3);background-image:url('https://www.transparenttextures.com/patterns/noise.png');background-blend-mode:overlay;position:sticky;top:0;z-index:10;}
+.banner-img{max-width:440px;width:82%;height:auto;display:block;margin:0 auto;}
+
+.site-network-bar{width:100%;background:#fff;border-bottom:1px solid #ddd;padding:8px 0;}
+.site-network-track{max-width:1100px;margin:0 auto;padding:0 15px;display:flex;align-items:center;gap:8px;overflow-x:auto;white-space:nowrap;-ms-overflow-style:none;scrollbar-width:none;}
+.site-network-track::after{content:"";flex:0 0 4px;}
+.site-network-track::-webkit-scrollbar{display:none;}
+.site-network-label{font-size:.68em;text-transform:uppercase;letter-spacing:.5px;color:#999;font-weight:900;flex-shrink:0;margin-right:2px;}
+.site-pill{display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:999px;border:1px solid var(--navy);background:#fff;color:var(--navy);font-size:.8em;font-weight:700;text-decoration:none;flex-shrink:0;transition:background .15s ease,color .15s ease;}
+.site-pill:hover{background:var(--navy);color:#fff;}
+.site-pill .pill-emoji{font-size:.95em;line-height:1;}
+.site-pill.current{background:var(--navy);color:#fff;cursor:default;}
+
+.content{width:94%;max-width:900px;display:flex;flex-direction:column;}
+
+.breadcrumb{font-size:.82rem;color:var(--text-light);padding:12px 0 4px;}
+.breadcrumb a{color:var(--navy-mid);text-decoration:none;font-weight:700;}
+.breadcrumb a:hover{text-decoration:underline;}
+.breadcrumb span{margin:0 5px;color:#aaa;}
+
+.hero-block{background:linear-gradient(135deg,var(--navy) 0%,#062a4e 100%);border-radius:10px;padding:44px 28px 34px;text-align:center;margin:14px 0 22px;box-shadow:var(--shadow);position:relative;overflow:hidden;}
+.hero-block::before{content:'';position:absolute;inset:0;background-image:url('https://www.transparenttextures.com/patterns/noise.png');opacity:.35;pointer-events:none;}
+.hero-eyebrow{display:inline-block;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);color:var(--sky);font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;padding:5px 15px;border-radius:4px;margin-bottom:14px;font-weight:700;position:relative;z-index:1;}
+.hero-block h1{font-size:clamp(1.8rem,5vw,2.9rem);font-weight:900;color:#fff;line-height:1.15;margin:0 0 12px;position:relative;z-index:1;}
+.hero-block h1 .tick{display:inline-block;background:rgba(255,255,255,.15);border:2px solid rgba(255,255,255,.35);color:#ffeb80;font-size:.7em;padding:2px 14px;border-radius:30px;vertical-align:middle;margin-right:8px;letter-spacing:.06em;}
+.hero-sub{color:rgba(255,255,255,.82);font-size:1rem;max-width:660px;margin:0 auto 24px;position:relative;z-index:1;}
+.quick-stats{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;position:relative;z-index:1;}
+.stat-pill{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:6px;padding:10px 16px;color:#fff;font-size:.83rem;min-width:110px;}
+.stat-pill strong{display:block;font-size:1.35rem;font-weight:900;color:var(--sky);line-height:1.2;}
+
+.live-box{background:var(--white);border:2px solid var(--border);border-left:6px solid var(--navy);border-radius:10px;padding:20px 22px;margin:0 0 24px;box-shadow:var(--shadow);display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between;}
+.live-box .lb-left{flex:1 1 220px;}
+.live-eyebrow{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--navy-mid);font-weight:900;}
+.live-yield{font-size:2.6rem;font-weight:900;color:var(--navy);line-height:1.1;}
+.live-meta{font-size:.85rem;color:var(--text-light);}
+.live-box .lb-right{flex:1 1 200px;text-align:right;font-size:.9rem;}
+.live-box .lb-right a{color:var(--navy-mid);font-weight:900;text-decoration:none;}
+.live-box .lb-right a:hover{text-decoration:underline;}
+
+.card{background:var(--white);border-radius:10px;padding:26px 28px;margin:0 0 22px;box-shadow:var(--shadow);border:1px solid #e2eaf2;}
+.card h2{color:var(--navy);font-weight:900;font-size:1.55rem;margin:0 0 6px;line-height:1.25;}
+.card h3{color:var(--navy-mid);font-weight:900;font-size:1.15rem;margin:22px 0 6px;}
+.section-lead{color:var(--text-light);font-size:.95rem;margin:0 0 16px;}
+.card p{margin:0 0 14px;color:var(--text-mid);}
+.card ul{margin:0 0 14px;padding-left:20px;color:var(--text-mid);}
+.card li{margin-bottom:8px;}
+.card a{color:var(--navy-mid);font-weight:700;}
+
+.highlight-box{background:linear-gradient(135deg,var(--navy),#062a4e);color:#fff;border-radius:10px;padding:24px 26px;margin:18px 0;}
+.highlight-box h3{color:var(--sky);margin-top:0;}
+.highlight-box p{color:rgba(255,255,255,.88);}
+.highlight-stats{display:flex;flex-wrap:wrap;gap:14px;margin-top:14px;}
+.hl-stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:8px;padding:12px 16px;flex:1 1 150px;}
+.hl-stat span{display:block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--sky);}
+.hl-stat strong{font-size:1.5rem;font-weight:900;color:#fff;}
+
+.info-box{background:#f1f7fd;border:1px solid var(--border);border-left:5px solid var(--navy-mid);border-radius:8px;padding:16px 18px;margin:16px 0;font-size:.94rem;color:var(--text-mid);}
+.warn-box{background:#fff8ec;border:1px solid #f3d9a8;border-left:5px solid var(--warn);border-radius:8px;padding:16px 18px;margin:16px 0;font-size:.94rem;color:#6b4a13;}
+.warn-box strong{color:#8a5a0b;}
+
+.table-wrap{border:3px solid var(--navy);border-radius:10px;overflow:hidden;margin:18px 0;background:#fff;}
+.table-bar{background:var(--navy);color:#fff;padding:11px 16px;font-weight:900;font-size:.95rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;}
+.table-bar small{font-weight:400;color:var(--sky);font-size:.78rem;}
+table{width:100%;border-collapse:collapse;font-size:.93rem;}
+th{background:var(--navy-mid);color:#fff;padding:10px 12px;text-align:left;font-weight:900;font-size:.85rem;}
+th.sortable{cursor:pointer;user-select:none;white-space:nowrap;}
+th.sortable:hover{background:#0d4a7d;}
+th.sortable::after{content:' ↕';opacity:.55;font-size:.85em;}
+td{padding:9px 12px;border-bottom:1px solid #e6eef6;color:var(--text-mid);}
+tbody tr:nth-child(even){background:#f8fbfe;}
+tbody tr:hover{background:var(--navy-soft);}
+.ticker-cell{font-weight:900;color:var(--navy);white-space:nowrap;}
+.ticker-cell a{color:var(--navy);text-decoration:none;}
+.ticker-cell a:hover{text-decoration:underline;}
+.rank-cell{font-weight:900;color:var(--text-light);width:34px;}
+.pos{color:var(--up);font-weight:900;}
+.neg{color:var(--down);font-weight:900;}
+.table-note{font-size:.8rem;color:var(--text-light);padding:10px 14px;background:#f8fbfe;}
+.scroll-x{overflow-x:auto;}
+.fund-name{font-size:.88rem;}
+
+.bar-row{display:flex;align-items:center;gap:12px;margin-bottom:10px;flex-wrap:wrap;}
+.bar-label{width:66px;font-weight:900;color:var(--navy);font-size:.9rem;}
+.bar-track{flex:1 1 180px;background:#e9f0f7;border-radius:6px;height:26px;position:relative;overflow:hidden;}
+.bar-fill{height:100%;background:linear-gradient(90deg,#2ecc71,var(--up));border-radius:6px;}
+.bar-fill.down{background:linear-gradient(90deg,#f1786a,var(--down));}
+.bar-val{width:78px;text-align:right;font-weight:900;color:var(--text);font-size:.9rem;}
+
+.calc{background:linear-gradient(135deg,#01294f,#001f3d);border-radius:10px;padding:26px;color:#fff;margin:20px 0;}
+.calc h3{color:var(--sky);margin:0 0 4px;font-size:1.2rem;}
+.calc p.sub{color:rgba(255,255,255,.75);font-size:.88rem;margin:0 0 16px;}
+.calc-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;}
+.calc-input{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:8px;padding:10px 14px;flex:1 1 240px;max-width:340px;}
+.calc-input span{font-size:1.3rem;font-weight:900;color:var(--sky);}
+.calc-input input{background:transparent;border:none;outline:none;color:#fff;font-family:'Lato',sans-serif;font-size:1.4rem;font-weight:900;width:100%;}
+.calc-select{flex:1 1 200px;max-width:300px;}
+.calc-select select{width:100%;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:8px;padding:14px;color:#fff;font-family:'Lato',sans-serif;font-size:1rem;font-weight:700;outline:none;}
+.calc-select select option{background:#01294f;color:#fff;}
+.calc-out{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px;}
+.co{flex:1 1 140px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.2);border-radius:8px;padding:14px 16px;}
+.co span{display:block;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--sky);}
+.co strong{font-size:1.55rem;font-weight:900;color:#fff;}
+.calc small{display:block;margin-top:14px;color:rgba(255,255,255,.6);font-size:.76rem;}
+
+.family-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:16px 0;}
+.family{background:#f8fbfe;border:2px solid var(--border);border-radius:10px;padding:16px 18px;}
+.family h4{margin:0 0 4px;color:var(--navy);font-size:1.02rem;font-weight:900;}
+.family .fam-tick{font-size:.85rem;font-weight:900;color:var(--navy-mid);margin-bottom:6px;}
+.family p{font-size:.87rem;color:var(--text-light);margin:0;}
+
+.takeaway-list{list-style:none;padding:0;margin:0;}
+.takeaway-item{display:flex;gap:12px;align-items:flex-start;background:#f8fbfe;border:1px solid var(--border);border-radius:8px;padding:14px 16px;margin-bottom:10px;}
+.takeaway-icon{font-size:1.4rem;line-height:1;}
+
+.faq-q{font-weight:900;color:var(--navy);margin:18px 0 4px;font-size:1.05rem;}
+
+.pro-cta{background:linear-gradient(135deg,#062a4e,#001f3d);border:3px solid var(--gold);border-radius:12px;padding:30px 26px;text-align:center;margin:24px 0;box-shadow:var(--shadow);}
+.pro-cta h2{color:var(--gold);font-size:1.6rem;font-weight:900;margin:0 0 8px;}
+.pro-cta p{color:rgba(255,255,255,.85);margin:0 auto 18px;max-width:560px;}
+.pro-features{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin:0 auto 22px;max-width:700px;text-align:left;}
+.pf{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:8px;padding:10px 14px;color:#fff;font-size:.88rem;font-weight:700;}
+.pro-btn{display:inline-block;background:linear-gradient(135deg,#FFD700,#FFA500);color:var(--navy);font-weight:900;font-size:1.1rem;padding:14px 34px;border-radius:10px;text-decoration:none;border:2px solid #FF8C00;box-shadow:0 6px 18px rgba(255,215,0,.35);transition:.25s;}
+.pro-btn:hover{transform:scale(1.06);box-shadow:0 10px 26px rgba(255,215,0,.55);}
+.pro-cta small{display:block;margin-top:12px;color:rgba(255,255,255,.6);font-size:.78rem;}
+
+.blog-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;}
+.blog-card{background:#fff;border:2px solid var(--border);border-radius:10px;padding:18px;text-decoration:none;display:block;transition:.25s;}
+.blog-card:hover{transform:translateY(-4px);border-color:var(--navy);box-shadow:0 8px 20px rgba(0,31,61,.18);}
+.bc-emoji{font-size:1.7rem;}
+.bc-title{font-weight:900;color:var(--navy);margin:6px 0 4px;font-size:1rem;line-height:1.3;}
+.bc-desc{font-size:.83rem;color:var(--text-light);margin-bottom:8px;}
+.bc-cta{font-weight:900;color:var(--navy-mid);font-size:.85rem;}
+.blog-card:hover .bc-cta{text-decoration:underline;}
+
+.sites-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;}
+.site-card{background:#f8fbfe;border:2px solid var(--border);border-radius:10px;padding:14px;text-decoration:none;text-align:center;transition:.2s;}
+.site-card:hover{background:var(--navy);border-color:var(--navy);}
+.site-card:hover .sc-name,.site-card:hover .sc-desc{color:#fff;}
+.sc-icon{font-size:1.6rem;}
+.sc-name{font-weight:900;color:var(--navy);font-size:.92rem;display:block;margin:4px 0 2px;}
+.sc-desc{font-size:.76rem;color:var(--text-light);display:block;}
+
+.share-buttons{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:20px 0;}
+.share-btn{padding:11px 24px;border-radius:8px;text-decoration:none;font-weight:900;color:#fff;font-size:.9rem;}
+.share-btn.fb{background:#1877f2;}
+.share-btn.x{background:#000;}
+
+.disclaimer-box{background:#fff;border:2px dashed #c0392b;border-radius:10px;padding:20px 22px;margin:22px 0;font-size:.88rem;color:#555;}
+.disclaimer-box strong{color:#c0392b;display:block;margin-bottom:6px;font-size:1rem;}
+
+.footer{width:100%;background:var(--navy);color:#fff;padding:26px 20px;text-align:center;margin-top:26px;font-size:.88rem;}
+.footer a{color:var(--sky);text-decoration:none;font-weight:700;margin:0 8px;}
+.footer a:hover{text-decoration:underline;}
+.footer p{margin:8px 0;}
+
+.back-to-top{display:block;margin:20px auto 0;background:var(--navy);color:#fff;border:none;border-radius:8px;padding:11px 24px;font-family:'Lato',sans-serif;font-weight:900;font-size:.9rem;cursor:pointer;}
+
+@media(max-width:600px){
+  .card{padding:20px 18px;}
+  .hero-block{padding:32px 18px 28px;}
+  .live-box .lb-right{text-align:left;}
+  table{font-size:.85rem;}
+  th,td{padding:8px 8px;}
+  .fund-name{display:none;}
+  th.col-name{display:none;}
+}
+
+.banner{text-align:center;margin:0 0 22px;}
+.banner img{max-width:100%;width:728px;height:auto;border-radius:6px;box-shadow:0 2px 8px rgba(0,0,0,.12);}
+.banner small{display:block;margin-top:6px;}
+.stock-map{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px;margin:16px 0;}
+.sm{background:#f8fbfe;border:2px solid var(--border);border-radius:10px;padding:14px 16px;}
+.sm h4{margin:0 0 8px;color:var(--navy);font-size:1rem;font-weight:900;}
+.sm table{font-size:.86rem;}
+.sm td{padding:5px 6px;border-bottom:1px solid #e6eef6;}
+.sm td:first-child{font-weight:900;color:var(--navy);}
+.sm td.r{text-align:right;}
+.tier{display:inline-block;font-size:.72rem;font-weight:900;letter-spacing:.06em;text-transform:uppercase;border-radius:4px;padding:2px 8px;margin-right:6px;vertical-align:middle;}
+.tier.t1{background:#e3f6ea;color:#1e7b45;}
+.tier.t2{background:#e6eff8;color:#0a3a63;}
+.tier.t3{background:#fff3df;color:#8a5a0b;}
+.pick{border:2px solid var(--border);border-radius:10px;padding:18px 20px;margin:0 0 14px;background:#fff;}
+.pick h3{margin:0 0 6px !important;}
+.pick .pick-stats{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 10px;}
+.pick .ps{background:#f1f7fd;border:1px solid var(--border);border-radius:6px;padding:5px 10px;font-size:.84rem;color:var(--text-mid);}
+.pick .ps b{color:var(--navy);}
+.sponsor-note{font-size:.82rem;color:var(--text-light);font-style:italic;}
+
+.toc{background:#fff;border:1px solid #e2eaf2;border-left:6px solid var(--down);border-radius:10px;padding:18px 22px;margin:0 0 22px;box-shadow:var(--shadow);}
+.toc b{display:block;color:var(--navy);font-weight:900;font-size:1.05rem;margin-bottom:8px;}
+.toc ol{margin:0;padding-left:20px;columns:2;column-gap:28px;font-size:.93rem;}
+.toc li{margin-bottom:6px;break-inside:avoid;}
+.toc a{color:var(--navy-mid);font-weight:700;text-decoration:none;}
+.toc a:hover{text-decoration:underline;}
+@media(max-width:600px){.toc ol{columns:1;}}
+.feat{margin:0 0 22px;border-radius:10px;overflow:hidden;box-shadow:var(--shadow);background:#001f3d;line-height:0;}
+.feat img{width:100%;height:auto;display:block;}
+.byline{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid #e2eaf2;border-radius:10px;padding:12px 16px;margin:0 0 22px;font-size:.9rem;color:var(--text-light);}
+.byline .av{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--navy),#0d4a7d);color:#fff;font-weight:900;display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex:0 0 42px;}
+.byline b{color:var(--navy);}
+.keybox{background:linear-gradient(135deg,#fff,#f1f7fd);border:2px solid var(--border);border-radius:10px;padding:18px 20px;margin:0 0 6px;}
+.keybox b.kh{display:block;color:var(--navy);font-weight:900;margin-bottom:8px;font-size:1.02rem;}
+.keybox ul{margin:0;padding-left:20px;}
+.fig{background:#fff;border:2px solid var(--border);border-radius:12px;padding:18px 18px 12px;margin:20px 0;position:relative;}
+.fig-t{font-weight:900;color:var(--navy);font-size:1.06rem;line-height:1.3;margin:0 0 2px;}
+.fig-s{font-size:.86rem;color:var(--text-light);margin:0 0 14px;}
+.fig-n{font-size:.78rem;color:var(--text-light);margin:12px 0 0;border-top:1px solid #e6eef6;padding-top:8px;}
+.fig svg{width:100%;height:auto;display:block;overflow:visible;}
+.fig svg text{font-family:'Lato',Arial,sans-serif;}
+.svgw{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+@media(max-width:640px){.svgw svg{min-width:560px;}}
+.lgd{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.82rem;color:var(--text-mid);margin:0 0 10px;}
+.lgd i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px;vertical-align:-1px;}
+.hb{display:grid;grid-template-columns:minmax(64px,auto) 1fr minmax(58px,auto);gap:10px;align-items:center;margin-bottom:9px;font-size:.9rem;}
+.hb .l{font-weight:900;color:var(--navy);white-space:nowrap;}
+.hb .l small{display:block;font-weight:400;color:var(--text-light);font-size:.76rem;white-space:normal;}
+.hb .t{background:#edf2f8;border-radius:6px;height:24px;position:relative;overflow:hidden;}
+.hb .f{position:absolute;left:0;top:0;bottom:0;border-radius:0 4px 4px 0;background:var(--c,#1f6fb5);width:var(--w);transform-origin:left center;}
+.hb .f.neg{background:var(--down);}
+.hb .v{font-weight:900;color:var(--text);text-align:right;white-space:nowrap;}
+.hb.mid .t{overflow:visible;background:none;}
+.hb.mid .t::before{content:'';position:absolute;left:0;right:0;top:0;bottom:0;background:#edf2f8;border-radius:6px;}
+.hb.mid .t::after{content:'';position:absolute;left:var(--z);top:-3px;bottom:-3px;width:2px;background:#7d8ea3;}
+.hb.mid .f{left:var(--x);border-radius:4px;}
+.js .fig .f{transform:scaleX(0);transition:transform .9s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--i,0)*45ms);}
+.js .fig.in .f{transform:none;}
+.js .fig .col{transform-box:fill-box;transform-origin:center bottom;transform:scaleY(0);transition:transform .7s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--i,0)*14ms);}
+.js .fig.in .col{transform:none;}
+.js .fig .ln{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.8s ease-out;}
+.js .fig.in .ln{stroke-dashoffset:0;}
+.js .fig .dot{opacity:0;transform-box:fill-box;transform-origin:center;transform:scale(.2);transition:opacity .5s,transform .5s cubic-bezier(.2,1.4,.4,1);transition-delay:calc(var(--i,0)*9ms);}
+.js .fig.in .dot{opacity:1;transform:none;}
+.js .fig .fade{opacity:0;transition:opacity .8s .9s;}
+.js .fig.in .fade{opacity:1;}
+.js .rv{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease;}
+.js .rv.in{opacity:1;transform:none;}
+[data-tip]{cursor:pointer;}
+.wtip{position:fixed;z-index:9999;pointer-events:none;background:#001f3d;color:#fff;border-radius:8px;padding:8px 11px;font-size:.8rem;line-height:1.4;box-shadow:0 6px 20px rgba(0,0,0,.3);max-width:230px;opacity:0;transition:opacity .12s;font-family:'Lato',Arial,sans-serif;}
+.wtip.on{opacity:1;}
+.wtip b{color:#8FD2FF;}
+.seg{display:flex;height:34px;border-radius:8px;overflow:hidden;gap:2px;background:#fff;}
+.seg span{display:flex;align-items:center;justify-content:center;color:#fff;font-weight:900;font-size:.78rem;white-space:nowrap;overflow:hidden;min-width:0;flex:0 0 var(--w);transform-origin:left center;}
+.js .fig .seg span{flex-basis:0;transition:flex-basis 1s cubic-bezier(.2,.8,.2,1);}
+.js .fig.in .seg span{flex-basis:var(--w);}
+.mix{border:2px solid var(--border);border-radius:10px;padding:14px 16px;margin:0 0 12px;background:#f8fbfe;}
+.mix h4{margin:0 0 2px;color:var(--navy);font-weight:900;font-size:1.02rem;}
+.mix .ms{font-size:.84rem;color:var(--text-light);margin:0 0 10px;}
+.mix .mk{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;}
+.mix .mk div{background:#fff;border:1px solid var(--border);border-radius:6px;padding:6px 10px;font-size:.82rem;color:var(--text-mid);}
+.mix .mk b{color:var(--navy);font-size:1rem;}
+.wkgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;}
+.wkd{background:#f8fbfe;border:2px solid var(--border);border-radius:10px;padding:10px 8px;min-width:0;}
+.wkd h4{margin:0;color:var(--navy);font-weight:900;font-size:.98rem;text-align:center;}
+.wkd .n{display:block;text-align:center;font-size:1.7rem;font-weight:900;color:var(--navy-mid);line-height:1.1;}
+.wkd .nl{display:block;text-align:center;font-size:.72rem;color:var(--text-light);margin-bottom:8px;}
+.wkd .chips{display:flex;flex-wrap:wrap;gap:4px;justify-content:center;}
+.chip{display:inline-block;background:#fff;border:1px solid var(--border);border-radius:5px;padding:2px 6px;font-size:.72rem;font-weight:900;color:var(--navy);}
+.js .fig .chip{opacity:0;transform:translateY(6px);transition:opacity .35s,transform .35s;transition-delay:calc(var(--i,0)*18ms);}
+.js .fig.in .chip{opacity:1;transform:none;}
+@media(max-width:640px){.wkgrid{grid-template-columns:1fr;}.wkd{display:grid;grid-template-columns:86px 1fr;align-items:center;gap:6px 10px;text-align:left;}.wkd h4,.wkd .n,.wkd .nl{text-align:left;}.wkd .hd{grid-row:1;}.wkd .chips{justify-content:flex-start;}}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;position:relative;margin:8px 0 4px;}
+.steps::before{content:'';position:absolute;left:6%;right:6%;top:19px;height:4px;background:#e1eaf4;border-radius:2px;}
+.steps::after{content:'';position:absolute;left:6%;top:19px;height:4px;background:linear-gradient(90deg,#1f6fb5,#27ae60);border-radius:2px;width:88%;transform-origin:left;}
+.js .fig .steps::after{transform:scaleX(0);transition:transform 2.2s ease-out .2s;}
+.js .fig.in .steps::after{transform:none;}
+.stp{text-align:center;position:relative;z-index:1;font-size:.84rem;color:var(--text-mid);}
+.stp i{display:flex;width:40px;height:40px;border-radius:50%;background:#fff;border:4px solid #1f6fb5;color:var(--navy);font-style:normal;font-weight:900;align-items:center;justify-content:center;margin:0 auto 8px;}
+.stp b{display:block;color:var(--navy);font-size:.92rem;}
+@media(max-width:600px){.steps{grid-template-columns:1fr 1fr;row-gap:16px;}.steps::before,.steps::after{display:none;}}
+.pc2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0;}
+.pc2>div{border-radius:10px;padding:16px 18px;border:2px solid;}
+.pc2 .pro-l{background:#effaf3;border-color:#bfe6cd;}
+.pc2 .con-l{background:#fff3f1;border-color:#f3c7c0;}
+.pc2 h3{margin:0 0 8px !important;font-size:1.05rem !important;}
+.pc2 .pro-l h3{color:#1e7b45 !important;}
+.pc2 .con-l h3{color:#b03a2e !important;}
+.pc2 ul{margin:0;padding-left:18px;font-size:.92rem;}
+@media(max-width:640px){.pc2{grid-template-columns:1fr;}}
+.verdict{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:14px 0;}
+.verdict div{background:#f8fbfe;border:2px solid var(--border);border-radius:10px;padding:14px 16px;font-size:.9rem;color:var(--text-mid);}
+.verdict b{display:block;color:var(--navy);font-size:1rem;margin-bottom:4px;}
+.calc label{display:block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--sky);margin-bottom:4px;}
+.calc .fld{flex:1 1 150px;}
+.calc .fld input,.calc .fld select{width:100%;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:8px;padding:11px 12px;color:#fff;font-family:'Lato',sans-serif;font-size:1.1rem;font-weight:900;outline:none;}
+.calc .fld select option{background:#01294f;color:#fff;}
+.calc input[type=range]{width:100%;accent-color:#8FD2FF;padding:0;border:none;background:none;height:28px;}
+.calc .rng{display:grid;grid-template-columns:70px 1fr 54px;gap:10px;align-items:center;margin-bottom:6px;font-weight:900;font-size:.92rem;}
+.calc .rng span:last-child{text-align:right;color:var(--sky);}
+.src{font-size:.84rem;color:var(--text-light);}
+.src li{margin-bottom:5px;}
+.card h2{scroll-margin-top:16px;}
+.card .tk{font-weight:900;color:var(--navy);}
+@media(prefers-reduced-motion:reduce){.js .rv,.js .fig .f,.js .fig .col,.js .fig .ln,.js .fig .dot,.js .fig .fade,.js .fig .chip,.js .fig .seg span,.js .fig .steps::after{transition:none !important;opacity:1 !important;transform:none !important;stroke-dashoffset:0 !important;}.js .fig .seg span{flex-basis:var(--w) !important;}}
+</style>
+<script>document.documentElement.className+=' js';</script>
+</head>
+<body>
+
+<header>
+  <a href="/"><img src="https://raw.githubusercontent.com/benjiesiegel1414/weeklyetfs-site/main/Weeklyftps%203.png" alt="WeeklyETFs.com Logo" class="banner-img"></a>
+</header>
+
+<!-- SITE NETWORK BAR -->
+<div class="site-network-bar">
+  <div class="site-network-track">
+    <span class="site-network-label">Our Sites:</span>
+    <a href="https://topdividendetfs.com/" class="site-pill" title="Top 100 Dividend ETFs ranked by yield &amp; performance"><span class="pill-emoji">💵</span> TopDividendETFs.com</a>
+    <span class="site-pill current" title="You're here"><span class="pill-emoji">📅</span> WeeklyETFs.com</span>
+    <a href="https://monthlyetfs.com/" class="site-pill" title="Best monthly paying dividend ETFs"><span class="pill-emoji">🗓️</span> MonthlyETFs.com</a>
+    <a href="https://growthetfs.com/" class="site-pill" title="High growth dividend &amp; growth ETFs"><span class="pill-emoji">📈</span> GrowthETFs.com</a>
+    <a href="https://etftotalreturns.com/" class="site-pill" title="Total return analysis &amp; performance metrics for ETFs"><span class="pill-emoji">📊</span> ETFTotalReturns.com</a>
+    <a href="https://dividendprojection.com/" class="site-pill" title="Dividend income calculator"><span class="pill-emoji">🧮</span> DividendProjection.com</a>
+    <a href="https://topdividendetfspro.com/" class="site-pill" title="PRO terminal: advanced ETF screener"><span class="pill-emoji">⭐</span> TopDividendETFsPRO</a>
+    <a href="https://topetfs.com/" class="site-pill" title="ETF news, research and live data"><span class="pill-emoji">📰</span> TopETFs.com</a>
+  </div>
+</div>
+
+<div class="content">
+
+  <div class="breadcrumb">
+    <a href="/">WeeklyETFs.com</a><span>›</span><a href="/blog">Blog</a><span>›</span>Should You Reinvest Weekly Dividends?
+  </div>
+
+  <div class="hero-block">
+    <div class="hero-eyebrow">Published December 11, 2026 · By Benjie</div>
+    <h1><span class="tick">DRIP MATH</span>Should You Reinvest Weekly Dividends? Weekly DRIP vs Taking the Cash (2026)</h1>
+    <p class="hero-sub">52 compounding cycles a year sounds powerful. It is, a little. What matters far more is <strong style="color:#fff;">which fund</strong> you are reinvesting into. I ran it on real history.</p>
+    <div class="quick-stats"><div class="stat-pill"><strong>52x</strong>Compounding cycles a year</div><div class="stat-pill"><strong>$14,645</strong>$10k in $QDTE, reinvested</div><div class="stat-pill"><strong>$13,118</strong>$10k in $QDTE, took cash</div><div class="stat-pill"><strong>+$5</strong>Weekly edge per $10k at 12%</div></div>
+  </div>
+
+  <div class="wx-pro-ad"></div>
+
+  <div class="byline"><div class="av">B</div><div><b>By Benjie</b> · Dividend investor for 11 years, founder of WeeklyETFs.com<br>Published December 11, 2026 · 11 min read · Data as of December 11, 2026</div></div>
+
+  <figure class="feat"><img src="/reinvesting-weekly-dividends-drip.jpg" alt="Reinvesting weekly dividends versus taking the cash, compared for six weekly dividend ETFs" width="1200" height="630" fetchpriority="high"></figure>
+
+  <nav class="toc" aria-label="Table of contents"><b>In this post</b><ol><li><a href="#answer">The quick answer</a></li><li><a href="#math">Does weekly DRIP compound faster?</a></li><li><a href="#real">Reinvest vs cash in 6 real funds</a></li><li><a href="#three">Three ways to handle payouts</a></li><li><a href="#split">How much to reinvest</a></li><li><a href="#calculator">Reinvest or spend calculator</a></li><li><a href="#howto">Setup and taxes</a></li><li><a href="#takeaway">My takeaway</a></li><li><a href="#faq">FAQ</a></li></ol></nav>
+
+
+  <div class="card" id="answer">
+    <h2>The quick answer</h2>
+    <p><strong>Reinvesting weekly dividends does compound faster than monthly or quarterly reinvesting, but the edge is tiny, and whether you should reinvest into the same fund depends on whether that fund holds its value.</strong> In a weekly payer with a positive total return, reinvesting has clearly beaten taking the cash. In one that's been bleeding, automatic reinvesting has meant buying more of a falling asset every single week.</p>
+    <p>Real numbers: $10,000 put into $QDTE at launch and fully reinvested is worth about $14,645 today, versus $13,118 if you took every payout as cash. Do the same with $ULTY and reinvesting leaves you with about $9,196, which is <em>less</em> than the $9,822 you'd have by taking the cash.</p>
+    <div class="keybox">
+      <b class="kh">Key takeaways</b>
+      <ul>
+        <li>Weekly compounding beats monthly by roughly $5 a year per $10,000 at a 12% yield. Nice, not life-changing.</li>
+        <li>DRIP works when total return is positive. It hurts when you're feeding a fund that keeps sinking.</li>
+        <li>If you spend 100% of a decaying fund's payout, your income shrinks every year. Reinvesting part of it is how you hold the line.</li>
+        <li>Reinvested payouts are still taxable in a regular brokerage account.</li>
+      </ul>
+    </div>
+    <div class="info-box"><strong>Before you flip the DRIP switch,</strong> check the fund's total return and price decay. <a href="https://topdividendetfspro.com/" target="_blank" rel="noopener">TopDividendETFsPRO</a> shows both, live, with advanced filtering and ratings across 130+ income ETFs. From $12.95/mo or lifetime access.</div>
+  </div>
+
+  <div class="card" id="math">
+    <h2>Does weekly DRIP really compound faster?</h2>
+    <p>Yes, and here's exactly how much. When a payout gets reinvested, it starts earning its own payouts. The sooner that happens, the more times it can repeat in a year. Weekly payers give you 52 cycles instead of 12 or 4.</p>
+    <div class="table-wrap">
+      <div class="table-bar">Effective annual yield when every payout is reinvested <small>Constant price</small></div>
+      <div class="scroll-x"><table>
+        <thead><tr><th>Stated yield</th><th>Quarterly</th><th>Monthly</th><th>Weekly</th></tr></thead>
+        <tbody><tr><td class="ticker-cell">4%</td><td>4.06%</td><td>4.07%</td><td><strong>4.08%</strong></td></tr><tr><td class="ticker-cell">8%</td><td>8.24%</td><td>8.30%</td><td><strong>8.32%</strong></td></tr><tr><td class="ticker-cell">12%</td><td>12.55%</td><td>12.68%</td><td><strong>12.73%</strong></td></tr><tr><td class="ticker-cell">20%</td><td>21.55%</td><td>21.94%</td><td><strong>22.09%</strong></td></tr><tr><td class="ticker-cell">30%</td><td>33.55%</td><td>34.49%</td><td><strong>34.87%</strong></td></tr><tr><td class="ticker-cell">40%</td><td>46.41%</td><td>48.21%</td><td><strong>48.95%</strong></td></tr></tbody>
+      </table></div>
+      <div class="table-note">(1 + yield / payments) raised to the number of payments, minus 1.</div>
+    </div>
+    <figure class="fig" role="group" aria-label="The weekly compounding edge is real, and small"><figcaption><div class="fig-t">The weekly compounding edge is real, and small</div><div class="fig-s">Extra first-year gain on $10,000 from reinvesting weekly instead of monthly, at the same yield</div></figcaption><div class="hb" data-tip="&lt;b&gt;4% yield&lt;/b&gt;&lt;br&gt;Monthly reinvesting: 4.07%&lt;br&gt;Weekly reinvesting: 4.08%&lt;br&gt;Extra per $10,000: $1 a year"><div class="l">4% yield</div><div class="t"><div class="f" style="--w:1.2%;--c:#1f6fb5;--i:0"></div></div><div class="v">$1</div></div><div class="hb" data-tip="&lt;b&gt;8% yield&lt;/b&gt;&lt;br&gt;Monthly reinvesting: 8.30%&lt;br&gt;Weekly reinvesting: 8.32%&lt;br&gt;Extra per $10,000: $2 a year"><div class="l">8% yield</div><div class="t"><div class="f" style="--w:2.9%;--c:#1f6fb5;--i:1"></div></div><div class="v">$2</div></div><div class="hb" data-tip="&lt;b&gt;12% yield&lt;/b&gt;&lt;br&gt;Monthly reinvesting: 12.68%&lt;br&gt;Weekly reinvesting: 12.73%&lt;br&gt;Extra per $10,000: $5 a year"><div class="l">12% yield</div><div class="t"><div class="f" style="--w:6.8%;--c:#1f6fb5;--i:2"></div></div><div class="v">$5</div></div><div class="hb" data-tip="&lt;b&gt;20% yield&lt;/b&gt;&lt;br&gt;Monthly reinvesting: 21.94%&lt;br&gt;Weekly reinvesting: 22.09%&lt;br&gt;Extra per $10,000: $15 a year"><div class="l">20% yield</div><div class="t"><div class="f" style="--w:20.4%;--c:#1f6fb5;--i:3"></div></div><div class="v">$15</div></div><div class="hb" data-tip="&lt;b&gt;30% yield&lt;/b&gt;&lt;br&gt;Monthly reinvesting: 34.49%&lt;br&gt;Weekly reinvesting: 34.87%&lt;br&gt;Extra per $10,000: $38 a year"><div class="l">30% yield</div><div class="t"><div class="f" style="--w:50.3%;--c:#1f6fb5;--i:4"></div></div><div class="v">$38</div></div><div class="hb" data-tip="&lt;b&gt;40% yield&lt;/b&gt;&lt;br&gt;Monthly reinvesting: 48.21%&lt;br&gt;Weekly reinvesting: 48.95%&lt;br&gt;Extra per $10,000: $74 a year"><div class="l">40% yield</div><div class="t"><div class="f" style="--w:98.0%;--c:#1f6fb5;--i:5"></div></div><div class="v">$74</div></div><div class="fig-n">Math only: constant share price and yield. Effective annual yield = (1 + yield / payments) ^ payments - 1.</div></figure>
+    <p>At a 12% yield, going from monthly to weekly reinvesting adds about $5 a year on $10,000. At 40% it's about $74. So the higher the yield, the more the frequency helps. But notice what's doing the heavy lifting in that table. It's the yield and the reinvesting itself, not the schedule.</p>
+    <p>That's why I never pick a fund <em>because</em> it pays weekly. The schedule is a nice bonus on a good fund. It can't rescue a bad one. I compared the two schedules head to head in <a href="/weekly-vs-monthly-dividend-etfs.html">weekly vs monthly dividend ETFs</a>.</p>
+  </div>
+
+  <div class="card" id="real">
+    <h2>What actually happened: reinvest vs take the cash in 6 real funds</h2>
+    <p class="section-lead">Theory assumes the share price sits still. Weekly payers don't. So I ran it on real history.</p>
+    <figure class="fig" role="group" aria-label="$10,000 at launch: take the cash vs reinvest every payout"><figcaption><div class="fig-t">$10,000 at launch: take the cash vs reinvest every payout</div><div class="fig-s">Total value today. "Took the cash" = what the shares are worth now plus all the payouts collected.</div></figcaption><div class="lgd"><span><i style="background:#8a99ab"></i>Took the cash (shares + cash)</span><span><i style="background:#1f6fb5"></i>Reinvested</span></div><div class="hb" data-tip="&lt;b&gt;$QDTE: took every payout as cash&lt;/b&gt;&lt;br&gt;Shares now worth $5,388&lt;br&gt;Cash collected $7,730&lt;br&gt;Total $13,118"><div class="l">$QDTE<small>took the cash</small></div><div class="t"><div class="f" style="--w:56.9%;--c:#8a99ab;--i:0"></div></div><div class="v">$13,118</div></div><div class="hb" data-tip="&lt;b&gt;$QDTE: reinvested every payout&lt;/b&gt;&lt;br&gt;Position now worth $14,645&lt;br&gt;Ahead by $1,528"><div class="l"><small>reinvested</small></div><div class="t"><div class="f" style="--w:63.5%;--c:#1f6fb5;--i:1"></div></div><div class="v">$14,645</div></div><div class="hb" data-tip="&lt;b&gt;$XDTE: took every payout as cash&lt;/b&gt;&lt;br&gt;Shares now worth $6,679&lt;br&gt;Cash collected $6,228&lt;br&gt;Total $12,907"><div class="l">$XDTE<small>took the cash</small></div><div class="t"><div class="f" style="--w:56.0%;--c:#8a99ab;--i:2"></div></div><div class="v">$12,907</div></div><div class="hb" data-tip="&lt;b&gt;$XDTE: reinvested every payout&lt;/b&gt;&lt;br&gt;Position now worth $13,852&lt;br&gt;Ahead by $944"><div class="l"><small>reinvested</small></div><div class="t"><div class="f" style="--w:60.1%;--c:#1f6fb5;--i:3"></div></div><div class="v">$13,852</div></div><div class="hb" data-tip="&lt;b&gt;$CHPY: took every payout as cash&lt;/b&gt;&lt;br&gt;Shares now worth $11,245&lt;br&gt;Cash collected $10,141&lt;br&gt;Total $21,386"><div class="l">$CHPY<small>took the cash</small></div><div class="t"><div class="f" style="--w:92.7%;--c:#8a99ab;--i:4"></div></div><div class="v">$21,386</div></div><div class="hb" data-tip="&lt;b&gt;$CHPY: reinvested every payout&lt;/b&gt;&lt;br&gt;Position now worth $22,607&lt;br&gt;Ahead by $1,221"><div class="l"><small>reinvested</small></div><div class="t"><div class="f" style="--w:98.0%;--c:#1f6fb5;--i:5"></div></div><div class="v">$22,607</div></div><div class="hb" data-tip="&lt;b&gt;$YMAX: took every payout as cash&lt;/b&gt;&lt;br&gt;Shares now worth $3,151&lt;br&gt;Cash collected $9,459&lt;br&gt;Total $12,610"><div class="l">$YMAX<small>took the cash</small></div><div class="t"><div class="f" style="--w:54.7%;--c:#8a99ab;--i:6"></div></div><div class="v">$12,610</div></div><div class="hb" data-tip="&lt;b&gt;$YMAX: reinvested every payout&lt;/b&gt;&lt;br&gt;Position now worth $12,968&lt;br&gt;Ahead by $359"><div class="l"><small>reinvested</small></div><div class="t"><div class="f" style="--w:56.2%;--c:#1f6fb5;--i:7"></div></div><div class="v">$12,968</div></div><div class="hb" data-tip="&lt;b&gt;$ULTY: took every payout as cash&lt;/b&gt;&lt;br&gt;Shares now worth $960&lt;br&gt;Cash collected $8,862&lt;br&gt;Total $9,822"><div class="l">$ULTY<small>took the cash</small></div><div class="t"><div class="f" style="--w:42.6%;--c:#8a99ab;--i:8"></div></div><div class="v">$9,822</div></div><div class="hb" data-tip="&lt;b&gt;$ULTY: reinvested every payout&lt;/b&gt;&lt;br&gt;Position now worth $9,196&lt;br&gt;Behind by $626"><div class="l"><small>reinvested</small></div><div class="t"><div class="f" style="--w:39.9%;--c:#1f6fb5;--i:9"></div></div><div class="v">$9,196</div></div><div class="hb" data-tip="&lt;b&gt;$WEEK: took every payout as cash&lt;/b&gt;&lt;br&gt;Shares now worth $10,003&lt;br&gt;Cash collected $662&lt;br&gt;Total $10,665"><div class="l">$WEEK<small>took the cash</small></div><div class="t"><div class="f" style="--w:46.2%;--c:#8a99ab;--i:10"></div></div><div class="v">$10,665</div></div><div class="hb" data-tip="&lt;b&gt;$WEEK: reinvested every payout&lt;/b&gt;&lt;br&gt;Position now worth $10,687&lt;br&gt;Ahead by $23"><div class="l"><small>reinvested</small></div><div class="t"><div class="f" style="--w:46.3%;--c:#1f6fb5;--i:11"></div></div><div class="v">$10,687</div></div><div class="fig-n">Source: Yahoo Finance prices and distributions (split-adjusted), from each fund's first trading day through December 11, 2026: $QDTE Mar 2024, $XDTE Mar 2024, $CHPY Apr 2025, $YMAX Jan 2024, $ULTY Feb 2024, $WEEK Mar 2025. Reinvested value uses dividend-adjusted prices. Cash is not assumed to earn interest. No taxes.</div></figure>
+    <p>Three different outcomes in one chart:</p>
+    <ul>
+      <li><strong>Reinvesting won clearly</strong> in $QDTE (+$1,528), $XDTE (+$944) and $CHPY (+$1,221). These had positive total returns, so every reinvested payout bought into something that kept producing.</li>
+      <li><strong>It barely mattered</strong> in $WEEK. T-bill yields are low and the price doesn't move, so there isn't much to compound.</li>
+      <li><strong>Reinvesting lost</strong> in $ULTY (-$626). Each week's payout went back in, and then lost value along with everything else. Taking the cash and walking away with it did better.</li>
+    </ul>
+    <p>This is the part most people miss about DRIP. Automatic reinvesting isn't good or bad on its own. It's a bet that the thing you're buying more of is worth owning more of. If total return is positive, keep the DRIP on and let it run. If the fund has a negative total return after a year or more, turning the DRIP off is the least you should do.</p>
+    <p>Not sure which bucket your fund is in? The <a href="/100-highest-total-return-weekly-etfs.html">total return ranking</a> sorts every weekly payer by what investors actually made, and <a href="/weekly-etfs-down-the-most-from-launch-price.html">this list</a> shows the funds that have fallen the most from their launch price.</p>
+  </div>
+
+  <div class="card" id="three">
+    <h2>The three ways to handle weekly payouts</h2>
+    <div class="verdict">
+      <div><b>1. Full DRIP</b>Every payout buys more of the same fund automatically. Best for funds with a positive total return, in the years you're still building.</div>
+      <div><b>2. Redirect</b>Take the weekly cash and buy something else: a core index fund, a dividend growth fund, or whatever's cheapest in your plan. You turn high-yield income into steadier assets.</div>
+      <div><b>3. Split</b>Reinvest enough to cover the fund's price decay and spend the rest. This is how you keep a weekly paycheck from shrinking.</div>
+    </div>
+    <p>I like option 2 more than most people expect. A high-yield weekly payer throws off a lot of cash fast. Using that cash to build positions in things that grow means your portfolio gets <em>less</em> dependent on the risky fund over time, not more. For core building blocks, my sister site <a href="https://growthetfs.com/" target="_blank" rel="noopener">GrowthETFs.com</a> covers growth and dividend growth funds, and <a href="https://topdividendetfs.com/" target="_blank" rel="noopener">TopDividendETFs.com</a> ranks 100+ dividend ETFs.</p>
+  </div>
+
+  <div class="card" id="split">
+    <h2>How much to reinvest so your income doesn't shrink</h2>
+    <p>If you're living on weekly income, here's the math that matters. Your income is yield times the value of your shares. If the share price falls 10% a year and you spend every payout, next year's income is 10% smaller. To hold it steady you have to put back what the price took away.</p>
+    <p>The rule is simple: <strong>reinvest a share of each payout equal to the decay rate divided by the yield.</strong></p>
+    <div class="table-wrap">
+      <div class="table-bar">Share of each payout to reinvest to keep your position value flat</div>
+      <div class="scroll-x"><table>
+        <thead><tr><th>Price decay</th><th>20% yield</th><th>30% yield</th><th>40% yield</th><th>60% yield</th></tr></thead>
+        <tbody><tr><td class="ticker-cell">5% a year</td><td>25%</td><td>17%</td><td>12%</td><td>8%</td></tr><tr><td class="ticker-cell">10% a year</td><td>50%</td><td>33%</td><td>25%</td><td>17%</td></tr><tr><td class="ticker-cell">15% a year</td><td>75%</td><td>50%</td><td>38%</td><td>25%</td></tr><tr><td class="ticker-cell">20% a year</td><td>All of it, and still short</td><td>67%</td><td>50%</td><td>33%</td></tr><tr><td class="ticker-cell">30% a year</td><td>All of it, and still short</td><td>All of it, and still short</td><td>75%</td><td>50%</td></tr></tbody>
+      </table></div>
+      <div class="table-note">Decay rate divided by yield. Whatever is left over is what you can spend without shrinking the position.</div>
+    </div>
+    <p>Take a fund yielding 30% whose price has been dropping 15% a year. Reinvest half of every payout and spend the other half, and your position stays about level. Your real spendable yield is 15%, not 30%. That's still great income. It's just an honest number.</p>
+    <figure class="fig" role="group" aria-label="Position value over 10 years: $10,000 in a 20% weekly payer"><figcaption><div class="fig-t">Position value over 10 years: $10,000 in a 20% weekly payer</div><div class="fig-s">Three paths. The gap between them is the whole argument for reinvesting at least part of each payout.</div></figcaption><div class="lgd"><span><i style="background:#27ae60"></i>Reinvest, price holds</span><span><i style="background:#1f6fb5"></i>Reinvest, price falls 10%/yr</span><span><i style="background:#e74c3c"></i>Spend it all, price falls 10%/yr</span></div><div class="svgw"><svg viewBox="0 0 720 300" role="img"><line x1="50" x2="642" y1="274.0" y2="274.0" stroke="#e6eef6"/><text x="44" y="278.0" text-anchor="end" font-size="11" fill="#666">$0k</text><line x1="50" x2="642" y1="209.0" y2="209.0" stroke="#e6eef6"/><text x="44" y="213.0" text-anchor="end" font-size="11" fill="#666">$20k</text><line x1="50" x2="642" y1="144.0" y2="144.0" stroke="#e6eef6"/><text x="44" y="148.0" text-anchor="end" font-size="11" fill="#666">$40k</text><line x1="50" x2="642" y1="79.0" y2="79.0" stroke="#e6eef6"/><text x="44" y="83.0" text-anchor="end" font-size="11" fill="#666">$60k</text><line x1="50" x2="642" y1="14.0" y2="14.0" stroke="#e6eef6"/><text x="44" y="18.0" text-anchor="end" font-size="11" fill="#666">$80k</text><text x="50.0" y="292" text-anchor="middle" font-size="11" fill="#666">Today</text><text x="168.4" y="292" text-anchor="middle" font-size="11" fill="#666">Yr 2</text><text x="286.8" y="292" text-anchor="middle" font-size="11" fill="#666">Yr 4</text><text x="405.2" y="292" text-anchor="middle" font-size="11" fill="#666">Yr 6</text><text x="523.6" y="292" text-anchor="middle" font-size="11" fill="#666">Yr 8</text><text x="642.0" y="292" text-anchor="middle" font-size="11" fill="#666">Yr 10</text><path class="ln" pathLength="1" d="M50.0,241.5 L109.2,234.3 L168.4,225.6 L227.6,214.8 L286.8,201.8 L346.0,185.8 L405.2,166.3 L464.4,142.6 L523.6,113.5 L582.8,78.1 L642.0,34.8" fill="none" stroke="#27ae60" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><path class="ln" pathLength="1" d="M50.0,241.5 L109.2,238.3 L168.4,234.8 L227.6,230.9 L286.8,226.6 L346.0,221.9 L405.2,216.8 L464.4,211.1 L523.6,204.9 L582.8,198.1 L642.0,190.6" fill="none" stroke="#1f6fb5" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><path class="ln" pathLength="1" d="M50.0,241.5 L109.2,244.8 L168.4,247.7 L227.6,250.3 L286.8,252.7 L346.0,254.8 L405.2,256.7 L464.4,258.5 L523.6,260.0 L582.8,261.4 L642.0,262.7" fill="none" stroke="#e74c3c" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="50.0" cy="241.5" r="9" fill="transparent" data-tip="&lt;b&gt;Reinvest, price holds&lt;/b&gt; · year 0&lt;br&gt;$10,000"/><circle cx="109.2" cy="234.3" r="9" fill="transparent" data-tip="&lt;b&gt;Reinvest, price holds&lt;/b&gt; · year 1&lt;br&gt;$12,209"/><circle cx="168.4" cy="225.6" r="9" fill="transparent" data-tip="&lt;b&gt;Reinvest, price holds&lt;/b&gt; · year 2&lt;br&gt;$14,907"/><circle cx="227.6" cy="214.8" r="9" fill="transparent" data-tip="&lt;b&gt;Reinvest, price holds&lt;/b&gt; · year 3&lt;br&gt;$18,200"/><circle cx="286.8" cy="201.8" r="9" fill="transparent" data-tip="&lt;b&gt;Reinvest, price holds&lt;/b&gt; · year 4&lt;br&gt;$22,221"/><circle cx="346.0" cy="185.8" r="9" fill="transparent" data-tip="&lt;b&gt;Reinvest, price holds&lt;/b&gt; · year 5&lt;br&gt;$27,131"/><circle cx="405.2" cy="166.3" r="9" fill="transparent" data-tip="&lt;b&gt;Reinvest, price holds&lt;/b&gt; · year 6&lt;br&gt;$33,125"/><circle cx="464.4" cy="142.6" r="9" fill="transparent" data-tip="&lt;b&gt;Reinvest, price holds&lt;/b&gt; · year 7&lt;br&gt;$40,443"/><circle cx="523.6" cy="113.5" r="9" fill="transparent" data-tip="&lt;b&gt;Reinvest, price holds&lt;/b&gt; · year 8&lt;br&gt;$49,379"/><circle cx="582.8" cy="78.1" r="9" fill="transparent" data-tip="&lt;b&gt;Reinvest, price holds&lt;/b&gt; · year 9&lt;br&gt;$60,288"/><circle cx="642.0" cy="34.8" r="9" fill="transparent" data-tip="&lt;b&gt;Reinvest, price holds&lt;/b&gt; · year 10&lt;br&gt;$73,608"/><circle cx="50.0" cy="241.5" r="9" fill="transparent" data-tip="&lt;b&gt;Reinvest, price falls 10%/yr&lt;/b&gt; · year 0&lt;br&gt;$10,000"/><circle cx="109.2" cy="238.3" r="9" fill="transparent" data-tip="&lt;b&gt;Reinvest, price falls 10%/yr&lt;/b&gt; · year 1&lt;br&gt;$10,988"/><circle cx="168.4" cy="234.8" r="9" fill="transparent" data-tip="&lt;b&gt;Reinvest, price falls 10%/yr&lt;/b&gt; · year 2&lt;br&gt;$12,075"/><circle cx="227.6" cy="230.9" r="9" fill="transparent" data-tip="&lt;b&gt;Reinvest, price falls 10%/yr&lt;/b&gt; · year 3&lt;br&gt;$13,268"/><circle cx="286.8" cy="226.6" r="9" fill="transparent" data-tip="&lt;b&gt;Reinvest, price falls 10%/yr&lt;/b&gt; · year 4&lt;br&gt;$14,579"/><circle cx="346.0" cy="221.9" r="9" fill="transparent" data-tip="&lt;b&gt;Reinvest, price falls 10%/yr&lt;/b&gt; · year 5&lt;br&gt;$16,020"/><circle cx="405.2" cy="216.8" r="9" fill="transparent" data-tip="&lt;b&gt;Reinvest, price falls 10%/yr&lt;/b&gt; · year 6&lt;br&gt;$17,604"/><circle cx="464.4" cy="211.1" r="9" fill="transparent" data-tip="&lt;b&gt;Reinvest, price falls 10%/yr&lt;/b&gt; · year 7&lt;br&gt;$19,344"/><circle cx="523.6" cy="204.9" r="9" fill="transparent" data-tip="&lt;b&gt;Reinvest, price falls 10%/yr&lt;/b&gt; · year 8&lt;br&gt;$21,256"/><circle cx="582.8" cy="198.1" r="9" fill="transparent" data-tip="&lt;b&gt;Reinvest, price falls 10%/yr&lt;/b&gt; · year 9&lt;br&gt;$23,357"/><circle cx="642.0" cy="190.6" r="9" fill="transparent" data-tip="&lt;b&gt;Reinvest, price falls 10%/yr&lt;/b&gt; · year 10&lt;br&gt;$25,665"/><circle cx="50.0" cy="241.5" r="9" fill="transparent" data-tip="&lt;b&gt;Spend it all, price falls 10%/yr&lt;/b&gt; · year 0&lt;br&gt;$10,000"/><circle cx="109.2" cy="244.8" r="9" fill="transparent" data-tip="&lt;b&gt;Spend it all, price falls 10%/yr&lt;/b&gt; · year 1&lt;br&gt;$9,000"/><circle cx="168.4" cy="247.7" r="9" fill="transparent" data-tip="&lt;b&gt;Spend it all, price falls 10%/yr&lt;/b&gt; · year 2&lt;br&gt;$8,100"/><circle cx="227.6" cy="250.3" r="9" fill="transparent" data-tip="&lt;b&gt;Spend it all, price falls 10%/yr&lt;/b&gt; · year 3&lt;br&gt;$7,290"/><circle cx="286.8" cy="252.7" r="9" fill="transparent" data-tip="&lt;b&gt;Spend it all, price falls 10%/yr&lt;/b&gt; · year 4&lt;br&gt;$6,561"/><circle cx="346.0" cy="254.8" r="9" fill="transparent" data-tip="&lt;b&gt;Spend it all, price falls 10%/yr&lt;/b&gt; · year 5&lt;br&gt;$5,905"/><circle cx="405.2" cy="256.7" r="9" fill="transparent" data-tip="&lt;b&gt;Spend it all, price falls 10%/yr&lt;/b&gt; · year 6&lt;br&gt;$5,314"/><circle cx="464.4" cy="258.5" r="9" fill="transparent" data-tip="&lt;b&gt;Spend it all, price falls 10%/yr&lt;/b&gt; · year 7&lt;br&gt;$4,783"/><circle cx="523.6" cy="260.0" r="9" fill="transparent" data-tip="&lt;b&gt;Spend it all, price falls 10%/yr&lt;/b&gt; · year 8&lt;br&gt;$4,305"/><circle cx="582.8" cy="261.4" r="9" fill="transparent" data-tip="&lt;b&gt;Spend it all, price falls 10%/yr&lt;/b&gt; · year 9&lt;br&gt;$3,874"/><circle cx="642.0" cy="262.7" r="9" fill="transparent" data-tip="&lt;b&gt;Spend it all, price falls 10%/yr&lt;/b&gt; · year 10&lt;br&gt;$3,487"/><g class="fade"><circle cx="642.0" cy="34.8" r="4.5" fill="#27ae60" stroke="#fff" stroke-width="2"/><text x="651.0" y="38.8" font-size="12" font-weight="900" fill="#333">$73.6k</text></g><g class="fade"><circle cx="642.0" cy="190.6" r="4.5" fill="#1f6fb5" stroke="#fff" stroke-width="2"/><text x="651.0" y="194.6" font-size="12" font-weight="900" fill="#333">$25.7k</text></g><g class="fade"><circle cx="642.0" cy="262.7" r="4.5" fill="#e74c3c" stroke="#fff" stroke-width="2"/><text x="651.0" y="266.7" font-size="12" font-weight="900" fill="#333">$3.5k</text></g></svg></div><div class="fig-n">Illustration only: constant 20% yield, no taxes. "Spend it all" shows the value of the shares only; it also collects cash along the way, a shrinking amount each year.</div></figure>
+    <p>The red line is what happens to the people who spend it all on a decaying fund. It's the same pattern I showed with weekly paychecks in <a href="/how-much-to-make-1000-a-week-in-dividends.html">how much you need for $1,000 a week in dividends</a>.</p>
+  </div>
+
+  <div class="calc rv" id="calculator">
+    <h3>Reinvest or spend calculator</h3>
+    <p class="sub">See how much of each payout you'd need to reinvest to hold your ground, and where full reinvesting could take you.</p>
+    <div class="calc-row">
+      <div class="fld"><label for="d-a">Amount invested ($)</label><input id="d-a" type="number" value="10000" min="0" step="1000" inputmode="numeric"></div>
+      <div class="fld"><label for="d-y">Yield (%)</label><input id="d-y" type="number" value="30" min="0" step="1" inputmode="decimal"></div>
+      <div class="fld"><label for="d-n">Years</label><input id="d-n" type="number" value="5" min="1" max="40" step="1" inputmode="numeric"></div>
+    </div>
+    <div style="margin-top:14px"><label for="d-d">Share price decay per year: <span id="d-dv" style="color:#fff">10%</span></label><input id="d-d" type="range" min="0" max="50" value="10" step="1"></div>
+    <div class="calc-out">
+      <div class="co"><span>Reinvest to stay level</span><strong id="d-o1">0%</strong></div>
+      <div class="co"><span>Spendable yield</span><strong id="d-o2">0%</strong></div>
+      <div class="co"><span>Value if you reinvest 100%</span><strong id="d-o3">$0</strong></div>
+      <div class="co"><span>If you spend 100%</span><strong id="d-o4" style="font-size:1.05rem">$0</strong></div>
+    </div>
+    <small>Assumes a constant yield and a steady decay rate, with weekly reinvestment and no taxes. Real funds are bumpier. Not financial advice.</small>
+  </div>
+
+  <div class="card" id="howto">
+    <h2>How to set up weekly dividend reinvestment</h2>
+    <ul>
+      <li><strong>Turn on DRIP per fund, not for the whole account.</strong> Most major US brokers let you switch dividend reinvestment on or off for each holding at no charge. That lets you DRIP the good ones and collect cash from the rest.</li>
+      <li><strong>Check for fractional shares.</strong> A weekly payout might be $12. If your broker only reinvests whole shares, that cash sits idle. Fractional reinvestment puts every dollar to work.</li>
+      <li><strong>Know when it buys.</strong> Automatic reinvestment happens on or right after the pay date at the market price. You don't pick the price. If you want control, take cash and place your own orders.</li>
+      <li><strong>Mind the calendar.</strong> Different funds pay on different days. <a href="/when-do-weekly-dividend-etfs-pay.html">Here is the ex-dividend day and pay day for every weekly ETF</a>.</li>
+    </ul>
+    <h3>The tax side of weekly DRIP</h3>
+    <p>In a regular brokerage account, a reinvested payout is taxed exactly like a cash payout. The IRS doesn't care that you never touched the money. Two more wrinkles that come with 52 reinvestments a year:</p>
+    <ul>
+      <li><strong>Lots of tax lots.</strong> Every reinvestment is a separate purchase with its own cost basis and purchase date. Your broker tracks them, but your tax forms get longer.</li>
+      <li><strong>Wash sales.</strong> If you sell shares at a loss within 30 days before or after a reinvestment bought more of the same fund, part of that loss can be disallowed for now. With a weekly DRIP running, you're almost always inside that window. If you plan to sell at a loss, turn the DRIP off first and talk to your tax pro.</li>
+    </ul>
+    <p>In a Roth IRA none of this applies, which is one reason I think a Roth is the best home for a weekly payer you're compounding. More in <a href="/how-are-weekly-dividend-etfs-taxed.html">how weekly dividend ETFs are taxed</a>.</p>
+  </div>
+
+  <div class="card rv" id="takeaway">
+    <h2>My takeaway</h2>
+    <p>Reinvesting is how I built my income in the first place. Eleven years in, I still think it's the closest thing to a cheat code that dividend investing has. But I'd rather reinvest into something that's growing than automatically pour money back into something that's shrinking.</p>
+    <p>So here's how I'd handle weekly payers. Positive total return and a price that's holding up? DRIP it and enjoy 52 compounding cycles a year. High yield with real decay? Take the cash, reinvest at least enough to cover the decay, and send the rest into steadier holdings. Negative total return for a year or more? The DRIP question is the wrong question. Ask whether you should own it at all, and start with <a href="/are-weekly-dividend-etfs-worth-it.html">are weekly dividend ETFs worth it</a>.</p>
+    <p>To project what reinvesting could do for your own numbers over time, try the free calculator at <a href="https://dividendprojection.com/" target="_blank" rel="noopener">DividendProjection.com</a> or our own <a href="/weekly-dividend-calculator.html">weekly dividend calculator</a>.</p>
+  </div>
+
+
+  <div class="pro-cta rv">
+    <h2>⭐ Only DRIP the Funds That Deserve It</h2>
+    <p>Reinvesting works when total return is positive. See total return, price decay and live yield for 130+ income ETFs before you turn it on.</p>
+    <div class="pro-features">
+      <div class="pf">🔎 Advanced filters on yield, decay and returns</div>
+      <div class="pf">📊 Live yields and price decay on every fund</div>
+      <div class="pf">🏅 Ratings across 130+ income ETFs</div>
+    </div>
+    <a class="pro-btn" href="https://topdividendetfspro.com/" target="_blank" rel="noopener">Unlock TopDividendETFsPRO →</a>
+    <small>From $12.95/mo or lifetime access.</small>
+  </div>
+
+  <div class="etf-signup" data-variant="featured" data-color="#001f3d" data-accent="#e74c3c" data-source="weeklyetfs"></div>
+  <script src="/email-signup.js" defer></script>
+
+  <div class="card" id="faq">
+    <h2>Reinvesting weekly dividends: questions, answered</h2>
+    <p class="faq-q">Should I reinvest weekly dividends or take the cash?</p><p>Reinvest when the fund has a positive total return and you do not need the income yet. From launch through December 11, 2026, $10,000 in $QDTE grew to about $14,645 with payouts reinvested versus $13,118 taking cash. For funds with a negative total return, reinvesting can do worse: in $ULTY the reinvested result was about $9,196 versus $9,822 taking cash.</p><p class="faq-q">Do weekly dividends compound faster than monthly dividends?</p><p>Yes, slightly. At a 12% yield with a constant price, reinvesting weekly gives an effective annual yield of 12.73% versus 12.68% for monthly, an extra $5 or so per $10,000 a year. The edge grows with the yield but stays small next to fund quality.</p><p class="faq-q">Do I pay taxes on reinvested weekly dividends?</p><p>Yes. In a taxable account, reinvested distributions are taxed the same as cash distributions for that year. Each reinvestment also creates a new tax lot. In a Roth IRA or other tax-advantaged account, reinvested payouts are not taxed as they compound.</p><p class="faq-q">How much of a weekly dividend should I reinvest?</p><p>To keep your position value and income from shrinking, reinvest a share of each payout roughly equal to the fund's annual price decay divided by its yield. A fund yielding 30% that loses 15% of its share price per year needs about half of each payout reinvested to stay level.</p><p class="faq-q">Can a weekly DRIP cause a wash sale?</p><p>It can. If you sell shares at a loss and a dividend reinvestment buys the same fund within 30 days before or after, the loss on a matching number of shares can be disallowed and added to the basis of the new shares. Turning off automatic reinvestment before selling at a loss avoids this.</p>
+  </div>
+
+  <div class="card">
+    <h2>Related posts</h2>
+    <div class="blog-grid"><a href="/weekly-vs-monthly-dividend-etfs.html" class="blog-card"><div class="bc-emoji">🥊</div><div class="bc-title">Weekly vs Monthly Dividend ETFs</div><div class="bc-desc">Which one actually pays better.</div><div class="bc-cta">Read →</div></a><a href="/how-are-weekly-dividend-etfs-taxed.html" class="blog-card"><div class="bc-emoji">🧾</div><div class="bc-title">How Weekly Dividend ETFs Are Taxed</div><div class="bc-desc">Return of capital, 1099-DIV and Roth IRAs.</div><div class="bc-cta">Read →</div></a><a href="/how-much-to-make-1000-a-week-in-dividends.html" class="blog-card"><div class="bc-emoji">💰</div><div class="bc-title">How Much for $1,000 a Week in Dividends?</div><div class="bc-desc">The math at every yield, and the catch.</div><div class="bc-cta">Read →</div></a><a href="/how-to-build-a-weekly-dividend-etf-portfolio.html" class="blog-card"><div class="bc-emoji">🧱</div><div class="bc-title">How to Build a Weekly Dividend ETF Portfolio</div><div class="bc-desc">3 sample mixes and the rules I use.</div><div class="bc-cta">Read →</div></a><a href="/100-highest-total-return-weekly-etfs.html" class="blog-card"><div class="bc-emoji">🚀</div><div class="bc-title">Highest Total Return Weekly ETFs</div><div class="bc-desc">Ranked by what you actually made.</div><div class="bc-cta">Read →</div></a><a href="/weekly-dividend-calculator.html" class="blog-card"><div class="bc-emoji">🧮</div><div class="bc-title">Weekly Dividend Calculator</div><div class="bc-desc">Model your weekly income.</div><div class="bc-cta">Open →</div></a></div>
+  </div>
+
+  <div class="card">
+    <h2>The rest of the network</h2>
+    <p class="section-lead">Free tools and rankings from the same team, all running on the same daily-updated ETF database.</p>
+    <div class="sites-grid">
+      <a href="https://topdividendetfspro.com/" class="site-card" target="_blank" rel="noopener"><div class="sc-icon">⭐</div><span class="sc-name">TopDividendETFsPRO</span><span class="sc-desc">The full screener terminal</span></a>
+      <a href="https://topdividendetfs.com/" class="site-card" target="_blank" rel="noopener"><div class="sc-icon">💵</div><span class="sc-name">TopDividendETFs</span><span class="sc-desc">100+ dividend ETFs ranked</span></a>
+      <a href="https://monthlyetfs.com/" class="site-card" target="_blank" rel="noopener"><div class="sc-icon">🗓️</div><span class="sc-name">MonthlyETFs</span><span class="sc-desc">Monthly income payers</span></a>
+      <a href="https://dividendprojection.com/" class="site-card" target="_blank" rel="noopener"><div class="sc-icon">🧮</div><span class="sc-name">DividendProjection</span><span class="sc-desc">Dividend income calculator</span></a>
+      <a href="https://growthetfs.com/" class="site-card" target="_blank" rel="noopener"><div class="sc-icon">📈</div><span class="sc-name">GrowthETFs</span><span class="sc-desc">Growth &amp; total return</span></a>
+      <a href="https://etftotalreturns.com/" class="site-card" target="_blank" rel="noopener"><div class="sc-icon">📊</div><span class="sc-name">ETFTotalReturns</span><span class="sc-desc">Head-to-head comparisons</span></a>
+      <a href="https://topdividendtools.com/" class="site-card" target="_blank" rel="noopener"><div class="sc-icon">🛠️</div><span class="sc-name">TopDividendTools</span><span class="sc-desc">Calculators &amp; screeners</span></a>
+    </div>
+  </div>
+
+  <div class="share-buttons">
+    <a class="share-btn fb" href="https://www.facebook.com/sharer/sharer.php?u=https://weeklyetfs.com/reinvesting-weekly-dividends-drip.html" target="_blank" rel="noopener">Share on Facebook</a>
+    <a class="share-btn x" href="https://twitter.com/intent/tweet?url=https://weeklyetfs.com/reinvesting-weekly-dividends-drip.html&amp;text=Should%20you%20reinvest%20weekly%20dividends%3F%20Weekly%20DRIP%20vs%20taking%20the%20cash%2C%20with%20real%20fund%20results" target="_blank" rel="noopener">Share on X</a>
+  </div>
+
+  <div class="disclaimer-box">
+    <strong>⚠️ Important Disclaimer</strong>
+    WeeklyETFs.com is an educational and entertainment resource. Nothing here is financial, tax or legal advice, a recommendation, or a buy or sell signal, and we are not financial advisors or tax professionals. Do your own research and consult a licensed professional before investing. Data as of December 11, 2026: prices and distributions from Yahoo Finance (split-adjusted). Reinvest and cash scenarios are hypothetical and ignore taxes and trading costs. Yields on weekly income ETFs change every week, distributions are not guaranteed, and past performance does not predict future results.
+  </div>
+
+  <div class="wx-pro-ad"></div>
+
+  <button class="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">Back To Top ↑</button>
+
+</div>
+
+<footer class="footer">
+  <p>
+    <a href="/terms.html">Terms of Use</a> |
+    <a href="/privacy.html">Privacy Policy</a> |
+    <a href="/faq.html">FAQ</a> |
+    <a href="/blog">Blog</a> |
+    <a href="/weekly-dividend-calculator.html">Weekly Dividend Calculator</a>
+  </p>
+  <p>
+    <a href="https://topdividendetfspro.com/" target="_blank" rel="noopener">TopDividendETFsPRO ⭐</a> |
+    <a href="https://topdividendetfs.com/" target="_blank" rel="noopener">Top Dividend ETFs</a> |
+    <a href="https://monthlyetfs.com/" target="_blank" rel="noopener">Monthly ETFs</a> |
+    <a href="https://topdividendtools.com/" target="_blank" rel="noopener">Top Dividend Tools 🛠️</a> | <a href="https://topetfs.com/" target="_blank" rel="noopener">TopETFs</a> | <a href="/advertise">Advertise</a>
+  </p>
+  <p>Want to sponsor WeeklyETFs.com? <a href="mailto:Business@TopDividendETFs.com">Business@TopDividendETFs.com</a></p>
+</footer>
+
+<script src="/site-search.js" defer></script>
+<script src="/pro-ads.js" defer></script>
+<script>
+(function(){
+  var els=document.querySelectorAll('.fig,.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+    els.forEach(function(e){io.observe(e);});
+  } else { els.forEach(function(e){e.classList.add('in');}); }
+  setTimeout(function(){els.forEach(function(e){var r=e.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0)e.classList.add('in');});},1200);
+  var tip=document.createElement('div');tip.className='wtip';document.body.appendChild(tip);
+  function show(el,x,y){tip.innerHTML=el.getAttribute('data-tip');tip.classList.add('on');var w=tip.offsetWidth,h=tip.offsetHeight;var l=Math.min(Math.max(8,x-w/2),innerWidth-w-8),t=y-h-14;if(t<8)t=y+18;tip.style.left=l+'px';tip.style.top=t+'px';}
+  function hide(){tip.classList.remove('on');}
+  document.addEventListener('pointermove',function(e){var el=e.target.closest&&e.target.closest('[data-tip]');if(el)show(el,e.clientX,e.clientY);else if(e.pointerType!=='touch')hide();},{passive:true});
+  document.addEventListener('pointerdown',function(e){var el=e.target.closest&&e.target.closest('[data-tip]');if(el)show(el,e.clientX,e.clientY);else hide();},{passive:true});
+  window.addEventListener('scroll',hide,{passive:true});
+  document.querySelectorAll('.cnt').forEach(function(el){
+    var to=parseFloat(el.getAttribute('data-to')),dec=+(el.getAttribute('data-dec')||0),pre=el.getAttribute('data-pre')||'',suf=el.getAttribute('data-suf')||'';
+    if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+    var t0=null;el.textContent=pre+(0).toFixed(dec)+suf;
+    function st(t){if(!t0)t0=t;var k=Math.min(1,(t-t0)/1300);k=1-Math.pow(1-k,3);el.textContent=pre+(to*k).toLocaleString('en-US',{minimumFractionDigits:dec,maximumFractionDigits:dec})+suf;if(k<1)requestAnimationFrame(st);}
+    setTimeout(function(){requestAnimationFrame(st);},350);
+  });
+})();
+</script><script>
+(function(){
+  var $=function(i){return document.getElementById(i)};
+  function f(n){return '$'+Math.round(n).toLocaleString('en-US')}
+  function run(){
+    var a=+$('d-a').value||0,y=(+$('d-y').value||0)/100,d=(+$('d-d').value||0)/100,n=+$('d-n').value||0;
+    var share=y>0?Math.min(1,d/y):0;
+    $('d-o1').textContent=y>0?(d>=y?'100%+':Math.round(share*100)+'%'):'n/a';
+    $('d-o2').textContent=(Math.max(0,y-d)*100).toFixed(1)+'%';
+    var g=Math.pow(1+y/52,52)*(1-d);
+    $('d-o3').textContent=f(a*Math.pow(g,n));
+    $('d-o4').textContent=f(a*Math.pow(1-d,n))+' + '+f(d>0?a*y*(1-Math.pow(1-d,n))/d:a*y*n)+' cash';
+    $('d-dv').textContent=Math.round(d*100)+'%';
+  }
+  ['d-a','d-y','d-d','d-n'].forEach(function(i){$(i).addEventListener('input',run)});run();
+})();
+</script>
+</body>
+</html>
