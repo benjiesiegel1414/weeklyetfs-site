@@ -193,6 +193,7 @@ const FONTS = `<link href="https://fonts.googleapis.com/css2?family=Lato:wght@40
 
 function header() {
   return `<header class="site"><a href="${SITE_URL}/"><img src="/weeklyetfs-logo.png" alt="WeeklyETFs.com Logo" class="banner-img"></a></header>
+<script src="/site-search.js"></script>
 <div class="site-network-bar"><div class="site-network-track"><span class="site-network-label">Our Sites:</span><a href="https://topdividendetfs.com/" class="site-pill">💵 TopDividendETFs.com</a><span class="site-pill current">📅 WeeklyETFs.com</span><a href="https://monthlyetfs.com/" class="site-pill">🗓️ MonthlyETFs.com</a><a href="https://growthetfs.com/" class="site-pill">📈 GrowthETFs.com</a><a href="https://topspaceetfs.com/" class="site-pill">🚀 TopSpaceETFs.com</a><a href="https://etftotalreturns.com/" class="site-pill">📊 ETFTotalReturns.com</a><a href="https://topetfs.com/" class="site-pill">📰 TopETFs.com</a><a href="https://everythingetfs.com/" class="site-pill">🌐 EverythingETFs.com</a><a href="https://everystocktool.com/" class="site-pill">🧰 EveryStockTool.com</a></div></div>`;
 }
 function footer(year) {
