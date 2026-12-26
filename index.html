@@ -12,6 +12,7 @@
     <meta name="robots" content="index, follow">
 
     <title>Weekly Dividend ETFs List 2026: Top 100+ ETFs That Pay Weekly</title>
+<link rel="preload" as="image" href="/weeklyetfs-logo.png">
     <meta name="description" content="Every ETF that pays dividends weekly in one free list: 100+ weekly dividend ETFs ranked by yield, with price decay and total return, updated daily. Plus a free weekly dividend calculator.">
 
     <!-- Google tag (gtag.js) -->
@@ -183,13 +184,19 @@
             box-shadow: 0 6px 16px rgba(0,0,0,.3);
         }
         /* prerender-link */ #etfBody td.symbol a{color:inherit;text-decoration:none}
+
+/* header: logo left, Go PRO right (same format as TopDividendETFs) */
+.hdr-in{justify-content:space-between!important;max-width:1200px;margin:0 auto}
+.banner-img{height:52px!important;width:auto!important;max-width:64%!important}
+.header-pro-btn{padding:8px 16px!important;font-size:.9em!important}
+@media(max-width:600px){.banner-img{height:42px!important}.header-pro-btn{padding:6px 11px!important;font-size:.8em!important}}
 </style>
 </head>
 <body>
     <header onclick="location.reload()">
         <div class="hdr-in">
-        <img src="https://raw.githubusercontent.com/benjiesiegel1414/weeklyetfs-site/main/Weeklyftps%203.png" alt="WeeklyETFs.com Logo" class="banner-img">
-        <a href="https://topdividendetfspro.com/" class="header-pro-btn" onclick="event.stopPropagation()" title="Top Dividend ETFs PRO">PRO 🏆</a>
+        <img src="/weeklyetfs-logo.png" alt="WeeklyETFs.com Logo" class="banner-img" width="640" height="160" fetchpriority="high" decoding="async">
+        <a href="https://topdividendetfspro.com/" class="header-pro-btn" onclick="event.stopPropagation()" title="Top Dividend ETFs PRO">Go PRO! 🏆</a>
         </div>
     </header>
 
